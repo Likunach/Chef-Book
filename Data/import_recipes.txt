@@ -1,0 +1,2 @@
+DessertRecipe|Banana Bread|Dessert|50|Easy|8|320|2 cups flour,3 ripe bananas,1 cup sugar|Mash bananas,Mix all ingredients,Bake 45 minutes|Vegetarian|2025-01-01|2025-01-01
+

@@ -1,0 +1,27 @@
+eggs|0.5
+milk|1.2
+flour|0.8
+sugar|1
+butter|2.5
+chicken|5
+beef|8
+fish|6
+tomatoes|1.5
+onions|0.8
+garlic|0.5
+salt|0.3
+pepper|1
+oil|3
+cheese|4
+corn|1.23
+berry|2.2
+cucumber|3.1
+avocado|3.4
+slices bread|3
+400g pasta|2
+chocolate|2
+baking soda|2
+cocoa powder|3
+vanilla extract|4
+unit egg|2
+apple|2.4
